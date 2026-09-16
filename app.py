@@ -45,7 +45,7 @@ st.markdown(
     /* Hide Streamlit branding */
     #MainMenu {visibility: hidden;}
     footer {visibility: hidden;}
-    header {visibility: hidden;}
+  
     .block-container { padding-top: 1.5rem; padding-bottom: 3rem; max-width: 1400px; }
 
     /* Sidebar */
